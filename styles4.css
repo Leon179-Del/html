@@ -1,0 +1,33 @@
+h1{
+    font-size: 70px;
+    text-shadow: 5px;
+    text-align: center;
+    text-decoration: underline;
+    text-transform: uppercase;
+}
+#division1{
+    background-color: black;
+    height: 100px;
+    width: 500px;
+}
+.division2{
+    background-color: white;
+    height: 5px;
+    width: 100px;
+}
+#division3{
+    background-color: rgb(228, 42, 42);
+    height:100px ;
+    width: 500px;
+}
+
+.division2{
+    background-color: white;
+    height: 5px;
+    width: 100px;
+}
+.division4{
+    background-color: green;
+    height: 100px;
+    width:500px;
+}
